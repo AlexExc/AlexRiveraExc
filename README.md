@@ -37,7 +37,10 @@
 
 <br clear="both">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=AlexRiveraExc&theme=tokyonight-duo&hide_border=Cierto&locale=es&short_numbers=falso&date_format=n%2Fj%5B%2FY%5D&mode=weekly)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=AlexRiveraExc&theme=dracula&hide_border=verdadero&short_numbers=verdadero)](https://git.io/streak-stats)
+
+
+![AlexExc GitHub stats](https://github-readme-stats.vercel.app/api?username=AlexRiveraExc&show_icons=true&theme=dracula)
 ###
 
 <br clear="both">
